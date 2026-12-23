@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+
+       <script src="script.js"></script>
+    </body>
+</html>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Самсонова Лада — Рекорды и все старты (2025–2026)</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
+body{background:linear-gradient(160deg,#003b73 0%,#0074d9 50%,#00a8e8 100%);min-height:100vh;padding:12px 10px 28px;color:#fff}
+.c{max-width:560px;margin:0 auto}
+.hd{background:linear-gradient(135deg,#00b4d8,#0077b6);border-radius:16px;padding:15px;box-shadow:0 8px 20px rgba(0,29,61,.35);border:1px solid rgba(255,255,255,.3);margin-bottom:10px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.hd h1{font-size:20px;font-weight:900;text-transform:uppercase;line-height:1.1}
+.sub{font-size:12.5px;font-weight:800;color:#caf0f8;margin-top:3px;text-transform:uppercase}
+.mt{font-size:11px;color:#e0fbfc;margin-top:4px;line-height:1.3}
+.bg{background:#03045e;padding:8px 11px;border-radius:12px;text-align:right;border:1px solid #48cae4;flex-shrink:0}
+.bg .y{font-size:13.5px;font-weight:900;color:#48cae4}
+.bg .d{font-size:10px;color:#ade8f4;margin-top:2px}
+.fl{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;margin-bottom:10px}
+.b{background:rgba(3,4,94,.65);border:1px solid rgba(144,224,239,.45);color:#caf0f8;padding:9px 2px;border-radius:10px;font-size:11px;font-weight:800;cursor:pointer;text-align:center}
+.b.on{background:#00b4d8;color:#03045e;border-color:#fff;box-shadow:0 0 10px rgba(0,180,216,.8)}
+.cd{background:linear-gradient(90deg,#0077b6,#023e8a);border-radius:12px;margin-bottom:7px;display:flex;overflow:hidden;border:1px solid rgba(144,224,239,.25)}
+.nm{background:#00b4d8;color:#03045e;font-weight:900;font-size:14px;width:30px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.di{width:98px;padding:7px;display:flex;flex-direction:column;justify-content:center;background:rgba(0,150,199,.35);flex-shrink:0}
+.dn{font-size:13.5px;font-weight:900}
+.sn{font-size:9.5px;font-weight:700;color:#ade8f4;text-transform:uppercase;margin-top:1px}
+.ps{flex:1;display:flex}
+.pl{flex:1;padding:7px 8px;display:flex;flex-direction:column;justify-content:center;border-left:1px solid rgba(255,255,255,.12)}
+.p5{background:rgba(3,4,94,.35);text-align:right}
+.pt{font-size:8.5px;text-transform:uppercase;color:#90e0ef;font-weight:700;margin-bottom:1px}
+.tm{font-size:14.5px;font-weight:900}
+.em{opacity:.45;font-size:13px}
+.st{font-size:9px;color:#caf0f8;opacity:.88;margin-top:2px;line-height:1.15}
+.nw{display:inline-block;background:#48cae4;color:#03045e;font-size:8.5px;font-weight:900;padding:1px 4px;border-radius:4px;margin-right:3px;vertical-align:middle}
+.mc{background:linear-gradient(135deg,#023e8a,#00509d);border-radius:12px;padding:10px 12px;margin-bottom:8px;border:1px solid rgba(144,224,239,.35)}
+.mti{font-size:12px;font-weight:800;margin-bottom:2px;line-height:1.25}
+.mme{font-size:10px;color:#90e0ef;font-weight:700;margin-bottom:6px}
+.mr{display:flex;justify-content:space-between;align-items:center;padding:4px 0;border-top:1px solid rgba(255,255,255,.12);font-size:11px;gap:6px}
+.mrs{font-weight:900;font-size:12px}
+.ft{text-align:center;font-size:10px;color:#caf0f8;margin-top:12px;opacity:.85}
+</style>
+</head>
+<body>
+<div class="c">
+  <div class="hd">
+      <div>
+            <h1>Самсонова Лада</h1>
+                  <div class="sub">Личные рекорды • II разряд</div>
+                        <div class="mt">11 лет (2015 г.р.) • ПОСШОР ВВС (Пенза)<br>Тренер: Абрамова Наталья Геннадьевна</div>
+                            </div>
+                                <div class="bg"><div class="y">2025–2026</div><div class="d">на 19.12.2026</div></div>
+                                  </div>
+                                    <div class="fl">
+                                        <button class="b on" onclick="go('all',this)">Все PB</button>
+                                            <button class="b" onclick="go('25',this)">25 м</button>
+                                                <button class="b" onclick="go('50',this)">50 м</button>
+                                                    <button class="b" onclick="go('new',this)">NEW</button>
+                                                        <button class="b" onclick="go('allm',this)">Старты (29)</button>
+                                                          </div>
+                                                            <div id="app"></div>
+                                                              <div class="ft">PB — личный рекорд • NEW — рекорды 17–19.12.2026 • Очки WA (AQUA)</div>
+                                                              </div>
+                                                              <script>
+                                                              const R=[
+                                                              ["50 м","Вольный стиль","30.19","12.12.26 • Новая Волна","30.45","07.11.26 • ДЛПП-4",0],
+                                                              ["100 м","Вольный стиль","1:09.65","16.05.26 • Новая Волна","1:09.27","17–19.12.26 • Декабрь",1],
+                                                              ["200 м","Вольный стиль","2:33.84","21.11.26 • Кубок ДЛПП","2:55.42","18.12.25 • ДЛПП-6",0],
+                                                              ["400 м","Вольный стиль","5:27.96","18.11.26 • Перв. обл.","5:41.18","23.05.26 • Кубок ДЛПП",0],
+                                                              ["800 м","Вольный стиль","—","Нет стартов","12:01.34","15.06.26 • ДЛПП-2",0],
+                                                              ["50 м","Баттерфляй","32.07","23.10.26 • День дельф.","31.89","17–19.12.26 • Декабрь",1],
+                                                              ["100 м","Баттерфляй","1:15.29","12.10.26 • Сурская волна","1:15.02","17–19.12.26 • Декабрь",1],
+                                                              ["200 м","Баттерфляй","3:00.50","02.10.26 • ДЛПП-3","3:06.24","17–19.12.26 • Декабрь",1],
+                                                              ["50 м","На спине","34.93","02.10.26 • ДЛПП-3","35.08","17–19.12.26 • Декабрь",1],
+                                                              ["100 м","На спине","1:15.90","14.11.26 • Новая Волна","1:19.52","07.11.26 • ДЛПП-4",0],
+                                                              ["200 м","На спине","3:03.13","08.11.25 • Новая Волна","2:57.58","13.06.26 • Кубок ДЛПП",0],
+                                                              ["50 м","Брасс","—","Нет стартов","42.26","15.06.26 • ДЛПП-2",0],
+                                                              ["100 м","Брасс","1:29.08","24.10.26 • Кубок ДЛПП","1:39.03","14.02.26 • Новая Волна",0],
+                                                              ["100 м","Комплекс","1:15.98","21.11.26 • ВАРМАНЭ","—","Нет в 50м",0],
+                                                              ["200 м","Комплекс","2:49.33","18.11.26 • Перв. обл.","2:50.23","17–19.12.26 • Декабрь",1],
+                                                              ["400 м","Комплекс","6:30.01","27.11.26 • День компл.","—","Нет стартов",0]
+                                                              ];
+ const raw = [
+  "Декабрьские соревнования (новые рекорды)|17–19.12.2026 • 50м|50 баттерфляй;31.89;1;II • 449/100 баттерфляй;1:15.02;1;II • 385/100 вольный стиль;1:09.27;1;II • 415/50 на спине;35.08;1;II • 448/200 комплекс;2:50.23;1;II • 402/200 баттерфляй;3:06.24;1;III",
+  "9 Этап Кубок Академии плавания «Новая Волна»|12.12.2026 • Пенза • 25м|50 вольный стиль;30.19;1;II • 432",
+  "Региональные соревнования «День комплексиста»|27.11.2026 • Саранск • 25м|100 комплекс;1:22.92;0;II • 293/200 комплекс;3:02.18;0;III • 297/400 комплекс;6:30.01;1;III • 281",
+  "10 этап Областного кубка ДЛП «Поволжье»|21.11.2026 • Пенза • 25м|200 вольный стиль;2:33.84;1;II • 359",
+  "Региональные соревнования «ВАРМАНЭ»|21–22.11.2026 • Саранск • 25м|100 вольный стиль (+0.63);1:10.52;0;II • 354/100 комплекс (+0.56);1:15.98;1;II • 381",
+  "Первенство Пензенской области по плаванию|18–19.11.2026 • Пенза • 25м|400 вольный стиль;5:27.96;1;II • 346/200 комплекс;2:49.33;1;II • 370",
+  "8 этап Кубок Академии плавания «Новая Волна»|14.11.2026 • Пенза • 25м|100 на спине;1:15.90;1;II • 360",
+  "ВС «Детская Лига Плавания „Поволжье“». 4 этап|07–08.11.2026 • Саратов • 50м|50 вольный стиль;30.45;1;II • 466/50 баттерфляй (+0.67);32.09;1;II • 441/100 баттерфляй (+0.69);1:18.89;1;II • 331/100 на спине (+0.78);1:19.52;1;II • 370/50 на спине (+0.65);36.69;0;II • 392",
+  "9 этап Областного кубка ДЛП «Поволжье»|24.10.2026 • Пенза • 25м|100 брасс;1:29.08;1;II • 343",
+  "Региональные соревнования «День дельфиниста»|23.10.2026 • Саранск • 25м|50 баттерфляй;32.07;1;II • 404/100 баттерфляй;1:17.75;0;II • 311",
+  "7 этап Кубок Академии плавания «Новая Волна»|17.10.2026 • Пенза • 25м|100 брасс;1:29.62;0;III • 336",
+  "Областные соревнования «Сурская волна», 2-й этап|12–13.10.2026 • Пенза • 25м|100 баттерфляй;1:15.29;1;II • 343/100 вольный стиль;1:09.73;0;II • 367/100 комплекс;1:17.20;0;II • 363",
+  "ВС «Детская Лига Плавания „Поволжье“». 3 этап|02–04.10.2026 • Пенза • 25м|50 на спине (предв.);34.93;1;II • 376/50 на спине (финал);36.32;0;II • 335/200 баттерфляй;3:00.50;1;III • 288/50 вольный стиль (предв.);30.59;0;III • 415/50 вольный стиль (финал);31.09;0;III • 395/50 в/с эстафета 4x50 (1 эт.);31.51;0;III • 380/100 баттерфляй;1:17.57;0;II • 313/50 баттерфляй (предв.);33.04;0;II • 370/50 баттерфляй (финал);33.13;0;II • 367/100 на спине;1:18.05;0;II • 331/100 комплекс;1:19.85;0;II • 328",
+  "8 этап Областного кубка ДЛП «Поволжье»|26.09.2026 • Пенза • 25м|100 баттерфляй;1:15.97;0;II • 334",
+  "Региональные соревнования «День спринтера»|25.09.2026 • Саранск • 25м|50 вольный стиль (+0.62);30.87;0;III • 404/50 баттерфляй;34.19;0;III • 333/100 комплекс;1:21.60;0;II • 308",
+  "6 этап Кубок Академии плавания «Новая Волна»|19.09.2026 • Пенза • 25м|50 вольный стиль;31.02;0;III • 398/100 комплекс;1:17.52;0;II • 359",
+  "7 этап Областного кубка ДЛП «Поволжье»|12.09.2026 • Пенза • 25м|50 вольный стиль;30.86;0;III • 404",
+  "Официальные соревнования «Время Быть Первым»|05.07.2026 • п. Мосрентген • 25м|100 комплекс;1:19.39;0;II • 334/200 комплекс;2:57.18;0;II • 323",
+  "ВС ДЛП «Поволжье». 2 этап|15–18.06.2026 • Пенза • 50м|50 брасс (предв.);42.26;1;III • 328/50 брасс (финал);43.03;0;III • 311/200 баттерфляй;3:18.18;1;III • 232/50 вольный стиль (финал);31.93;0;III • 404/50 вольный стиль (предв.);32.09;0;III • 398/100 в/с эстафета 4x100 (1 эт.);1:10.98;1;II • 386/100 баттерфляй;1:24.12;0;III • 273/50 баттерфляй (предв.);34.10;0;II • 367/50 баттерфляй (финал);34.01;0;II • 370/200 комплекс;2:58.86;0;II • 347/800 вольный стиль;12:01.34;1;III • 302",
+  "6 этап Областного кубка ДЛП «Поволжье»|13.06.2026 • Пенза • 50м|200 на спине;2:57.58;1;III • 333",
+  "5 этап Кубок Академии плавания «Новая Волна»|06.06.2026 • Пенза • 50м|50 вольный стиль;32.29;0;III • 390/50 на спине;37.08;0;II • 380",
+  "5 этап Областного кубка ДЛП «Поволжье»|23.05.2026 • Пенза • 50м|400 вольный стиль;5:41.18;1;III • 323",
+  "4 этап Кубок Академии плавания «Новая Волна»|16.05.2026 • Пенза • 25м|100 вольный стиль;1:09.65;1;II • 375",
+  "Всероссийские соревнования «Кубок ПГУФКСИТ»|08–10.05.2026 • Казань • 50м|50 вольный стиль;31.79;0;III • 409/100 баттерфляй;1:21.95;0;III • 295/50 на спине;36.23;1;II • 407/100 вольный стиль;1:12.55;0;II • 362/50 баттерфляй;34.37;0;III • 359/100 на спине;1:21.27;0;II • 347",
+  "Первенство Пензенской области по плаванию|05–06.05.2026 • Пенза • 50м|200 комплекс;3:00.97;0;II • 335/100 вольный стиль;1:12.70;0;II • 359/100 баттерфляй;1:24.53;0;III • 269",
+  "4 этап Областного кубка ДЛП «Поволжье»|25.04.2026 • Пенза • 50м|200 комплекс;2:56.66;1;II • 360",
+  "3 этап Кубок Академии плавания «Новая Волна»|18.04.2026 • Пенза • 50м|50 баттерфляй;34.25;0;II • 362",
+  "Региональные соревнования «Лисьма»|11–12.04.2026 • Саранск • 50м|50 вольный стиль (+0.67);31.14;0;II • 435/50 баттерфляй (+0.60);34.15;0;II • 366/100 вольный стиль (+0.66);1:13.74;0;III • 344/100 на спине;1:21.94;0;II • 338",
+  "3 этап Областного кубка ДЛП «Поволжье»|28.03.2026 • Пенза • 50м|100 вольный стиль;1:11.56;0;II • 377",
+  "Областные соревнования «Сурская волна», 1-й этап|25–26.03.2026 • Пенза • 50м|100 баттерфляй;1:20.31;0;II • 314/200 комплекс (+0.55);2:59.08;0;II • 345",
+  "2 этап Кубок Академии плавания «Новая Волна»|14.03.2026 • Пенза • 50м|200 комплекс;2:56.86;0;II • 359",
+  "2 этап Областного кубка ДЛП «Поволжье»|21.02.2026 • Пенза • 50м|100 на спине;1:21.07;0;II • 349",
+  "1 этап Кубок Академии плавания «Новая Волна»|14.02.2026 • Пенза • 50м|100 брасс;1:39.03;1;III • 271/800 вольный стиль (EXH);12:10.20;0;III • 291",
+  "Межрегиональные соревнования ДЛП «Поволжье». 1 этап|31.01–01.02.2026 • Пенза • 50м|50 на спине;38.82;0;III • 331/100 баттерфляй;1:27.93;0;III • 239/800 вольный стиль;12:18.84;0;III • 281/50 баттерфляй;37.20;0;III • 283/200 комплекс;3:09.65;0;III • 291/100 на спине;WDR;0;—/200 баттерфляй;DSQ;0;—",
+  "1 этап Областного кубка ДЛП «Поволжье»|24.01.2026 • Пенза • 50м|50 вольный стиль;31.97;0;III • 402",
+  "ВС «Детская Лига плавания „Поволжье“». 6 этап|18–21.12.2025 • Пенза • 50м|50 баттерфляй (финал);37.87;0;I (ю) • 268/50 баттерфляй (предв.);38.90;0;I (ю) • 247/100 вольный стиль;1:20.57;0;III • 264/200 комплекс;3:13.71;0;III • 275/50 на спине (предв.);38.94;0;III • 328/50 на спине (финал);38.91;0;III • 328/100 в/с эстафета 4x100 (1 эт.);1:17.54;0;III • 296/200 вольный стиль;2:55.42;1;III • 261/50 вольный стиль (предв.);33.59;0;I (ю) • 347/50 вольный стиль (финал);33.23;0;III • 358/800 вольный стиль;12:44.61;0;III • 254",
+  "Кубок Академии плавания «Новая Волна» 10 этап|13.12.2025 • Пенза • 25м|100 комплекс;1:24.35;0;III • 278",
+  "8 этап Областного кубка ДЛП «Поволжье»|06.12.2025 • Пенза • 50м|200 комплекс;3:12.52;0;III • 281",
+  "Соревнования СШОР ВВС «Сурская волна»|03–04.12.2025 • Пенза • 25м|100 на спине;1:24.44;0;III • 261/200 комплекс;3:04.62;0;III • 285",
+  "7 этап Областного кубка ДЛП «Поволжье»|22.11.2025 • Пенза • 50м|400 вольный стиль;5:58.79;0;III • 282",
+  "Региональные соревнования «Варманэ»|15–16.11.2025 • Саранск • 25м|50 вольный стиль;33.50;0;I (ю) • 316/50 баттерфляй;36.65;0;I (ю) • 278/100 вольный стиль;1:14.41;0;III • 307/100 баттерфляй (+0.45);1:28.19;0;III • 213",
+  "9 этап Кубок Академии плавания «Новая Волна»|08.11.2025 • Пенза • 25м|200 на спине;3:03.13;1;III • 267",
+  "6 этап Областного кубка ДЛП «Поволжье»|25.10.2025 • Пенза • 25м|100 комплекс;1:27.26;0;III • 251",
+  "8 этап Кубок Академии плавания «Новая Волна»|18.10.2025 • Пенза • 25м|100 брасс;1:43.93;0;I (ю) • 216",
+  "Первенство спортшкол г. Пензы и г. Заречного|15–16.10.2025 • Пенза • 25м|100 на спине;1:25.74;0;III • 250/100 комплекс;1:28.23;0;III • 243",
+  "5 этап Областного кубка ДЛП «Поволжье»|04.10.2025 • Пенза • 50м|100 на спине;1:25.99;0;III • 293",
+  "ВС «Детская Лига Плавания „Поволжье“». 4 этап|26–28.09.2025 • Пенза • 25м|50 на спине (предв.);40.54;0;III • 241/50 вольный стиль (предв.);33.94;0;I (ю) • 304/50 вольный стиль (финал);34.47;0;I (ю) • 290/50 баттерфляй (предв.);39.10;0;I (ю) • 229/50 баттерфляй (финал);40.38;0;I (ю) • 208/100 комплекс;1:32.27;0;III • 213"
+  ];
+
+  function go(m, el) {
+    document.querySelectorAll('.b').forEach(x => x.classList.remove('on'));
+      if (el) el.classList.add('on');
+        const a = document.getElementById('app');
+          if (m === 'allm') {
+              a.innerHTML = raw.map(line => {
+                    const p = line.split('|');
+                          const rows = p[2].split('/').map(it => {
+                                  const s = it.split(';');
+                                          const pb = s[2] === '1' ? '<span class="nw" style="margin-left:4px">PB</span>' : '';
+                                                  return '<div class="mr"><div>' + s[0] + '</div><div style="text-align:right;flex-shrink:0"><span class="mrs">' + s[1] + '</span>' + pb + ' <span style="opacity:.75;font-size:10px">(' + s[3] + ')</span></div></div>';
+                                                        }).join('');
+                                                              return '<div class="mc"><div class="mti">' + p[0] + '</div><div class="mme">' + p[1] + '</div>' + rows + '</div>';
+                                                                  }).join('');
+                                                                      return;
+                                                                        }
+                                                                          a.innerHTML = R.map((r, i) => {
+                                                                              if ((m === 'new' && !r[6]) || (m === '25' && r[2] === '—') || (m === '50' && r[4] === '—')) return '';
+                                                                                  const s2 = (m === 'all' || m === '25') ? '<div class="pl"><div class="pt">25 метров</div><div class="tm ' + (r[2] === '—' ? 'em' : '') + '">' + r[2] + '</div><div class="st">' + r[3] + '</div></div>' : '';
+                                                                                      const s5 = (m === 'all' || m === '50' || m === 'new') ? '<div class="pl p5"><div class="pt">50 метров</div><div class="tm ' + (r[4] === '—' ? 'em' : '') + '">' + (r[6] ? '<span class="nw">NEW</span>' : '') + r[4] + '</div><div class="st">' + r[5] + '</div></div>' : '';
+                                                                                          return '<div class="cd"><div class="nm">' + (i + 1) + '</div><div class="di"><div class="dn">' + r[0] + '</div><div class="sn">' + r[1] + '</div></div><div class="ps">' + s2 + s5 + '</div></div>';
+                                                                                            }).join('');
+                                                                                            }
+                                                                                            go('all');
+                                                                  // --- Блок добавления новых результатов ---
+                                                                  const fb = document.querySelector('.fl');
+                                                                  fb.style.gridTemplateColumns = 'repeat(6, 1fr)';
+                                                                  fb.innerHTML += '<button class="b" style="background:#0096c7;color:#fff;border-color:#90e0ef" onclick="go(\'add\',this)">+ Старт</button>';
+
+                                                                  const savedR = JSON.parse(localStorage.getItem('lada_R') || 'null');
+                                                                  const savedM = JSON.parse(localStorage.getItem('lada_M') || 'null');
+                                                                  if (savedR) { R.length = 0; savedR.forEach(x => R.push(x)); }
+                                                                  if (savedM) { raw.length = 0; savedM.forEach(x => raw.push(x)); }
+
+                                                                  const oldGo = go;
+                                                                  go = function(m, el) {
+                                                                    if (m !== 'add') return oldGo(m, el);
+                                                                      document.querySelectorAll('.b').forEach(x => x.classList.remove('on'));
+                                                                        if (el) el.classList.add('on');
+                                                                          const opts = R.map((r, i) => '<option value="' + i + '">' + r[0] + ' ' + r[1] + '</option>').join('');
+                                                                            document.getElementById('app').innerHTML = `
+                                                                                <div class="mc" style="padding:14px">
+                                                                                      <div class="mti" style="font-size:14px;margin-bottom:10px">Добавить новый результат</div>
+                                                                                            <div style="display:grid;gap:8px;font-size:12px">
+                                                                                                    <input id="n_meet" placeholder="Название соревнований (напр. Кубок города)" style="padding:9px;border-radius:8px;border:none;width:100%">
+                                                                                                            <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px">
+                                                                                                                      <input id="n_date" placeholder="Дата (напр. 25.01.2027)" style="padding:9px;border-radius:8px;border:none">
+                                                                                                                                <select id="n_pool" style="padding:9px;border-radius:8px;border:none">
+                                                                                                                                            <option value="25">Бассейн 25 м</option>
+                                                                                                                                                        <option value="50">Бассейн 50 м</option>
+                                                                                                                                                                  </select>
+                                                                                                                                                                          </div>
+                                                                                                                                                                                  <select id="n_dist" style="padding:9px;border-radius:8px;border:none">${opts}</select>
+                                                                                                                                                                                          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px">
+                                                                                                                                                                                                    <input id="n_time" placeholder="Время (напр. 31.45)" style="padding:9px;border-radius:8px;border:none">
+                                                                                                                                                                                                              <input id="n_wa" placeholder="Разряд/WA (напр. I • 480)" style="padding:9px;border-radius:8px;border:none">
+                                                                                                                                                                                                                      </div>
+                                                                                                                                                                                                                              <label style="display:flex;align-items:center;gap:6px;padding:4px 0;font-weight:700">
+                                                                                                                                                                                                                                        <input type="checkbox" id="n_pb" checked style="width:16px;height:16px"> Это новый личный рекорд (PB / NEW)
+                                                                                                                                                                                                                                                </label>
+                                                                                                                                                                                                                                                        <button onclick="saveNew()" style="background:#48cae4;color:#03045e;font-weight:900;padding:11px;border:none;border-radius:10px;font-size:13px;cursor:pointer">Сохранить результат</button>
+                                                                                                                                                                                                                                                                <button onclick="resetData()" style="background:rgba(255,255,255,.15);color:#caf0f8;padding:7px;border:none;border-radius:8px;font-size:11px;cursor:pointer;margin-top:4px">Сбросить добавленные вручную</button>
+                                                                                                                                                                                                                                                                      </div>
+                                                                                                                                                                                                                                                                          </div>`;
+                                                                                                                                                                                                                                                                          };
+
+                                                                                                                                                                                                                                                                          function saveNew() {
+                                                                                                                                                                                                                                                                            const meet = document.getElementById('n_meet').value.trim() || 'Новый старт';
+                                                                                                                                                                                                                                                                              const date = document.getElementById('n_date').value.trim() || '2027';
+                                                                                                                                                                                                                                                                                const pool = document.getElementById('n_pool').value;
+                                                                                                                                                                                                                                                                                  const idx = parseInt(document.getElementById('n_dist').value);
+                                                                                                                                                                                                                                                                                    const time = document.getElementById('n_time').value.trim();
+                                                                                                                                                                                                                                                                                      const wa = document.getElementById('n_wa').value.trim() || '—';
+                                                                                                                                                                                                                                                                                        const isPb = document.getElementById('n_pb').checked;
+                                                                                                                                                                                                                                                                                          if (!time) return alert('Введите время заплыва!');
+
+                                                                                                                                                                                                                                                                                            const distName = R[idx][0].replace(' ', '') + ' ' + R[idx][1].toLowerCase();
+                                                                                                                                                                                                                                                                                              const entry = meet + '|' + date + ' • ' + pool + 'м|' + distName + ';' + time + ';' + (isPb ? '1' : '0') + ';' + wa;
+                                                                                                                                                                                                                                                                                                raw.unshift(entry);
+
+                                                                                                                                                                                                                                                                                                  if (isPb) {
+                                                                                                                                                                                                                                                                                                      const shortInfo = date + ' • ' + meet;
+                                                                                                                                                                                                                                                                                                          if (pool === '25') { R[idx][2] = time; R[idx][3] = shortInfo; }
+                                                                                                                                                                                                                                                                                                              else { R[idx][4] = time; R[idx][5] = shortInfo; R[idx][6] = 1; }
+                                                                                                                                                                                                                                                                                                                }
+
+                                                                                                                                                                                                                                                                                                                  localStorage.setItem('lada_R', JSON.stringify(R));
+                                                                                                                                                                                                                                                                                                                    localStorage.setItem('lada_M', JSON.stringify(raw));
+                                                                                                                                                                                                                                                                                                                      alert('Результат сохранён!');
+                                                                                                                                                                                                                                                                                                                        go('all', document.querySelector('.b'));
+                                                                                                                                                                                                                                                                                                                        }
+
+                                                                                                                                                                                                                                                                                                                        function resetData() {
+                                                                                                                                                                                                                                                                                                                          if (confirm('Вернуть исходную базу до 19.12.2026?')) {
+                                                                                                                                                                                                                                                                                                                              localStorage.removeItem('lada_R');
+                                                                                                                                                                                                                                                                                                                                  localStorage.removeItem('lada_M');
+                                                                                                                                                                                                                                                                                                                                      location.reload();
+                                                                                                                                                                                                                                                                                                                                        }
+                                                                                                                                                                                                                                                                                                                                        }
+                                                                                                                                                                                                                                                                                                                                        </script>
+                                                                                                                                                                                                                                                                                                                                        </body>
+                                                                                                                                                                                                                                                                                                                                        </html>
+                                                                                                                                                                                                                                                                                                                                                                                                                    
